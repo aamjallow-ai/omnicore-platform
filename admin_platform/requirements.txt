@@ -1,0 +1,9 @@
+sqlite3
+psutil
+dataclasses
+typing
+logging
+subprocess
+os
+shutil
+datetime

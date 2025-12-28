@@ -1,0 +1,106 @@
+database:
+  path: D:/OmniCore/footballai/data/football.db
+features:
+  head_to_head_window: 10
+  recent_form_window: 5
+  team_stats_window: 10
+integration:
+  api:
+    endpoint: /predictions/retrain
+    method: POST
+  monitoring:
+    health_check_endpoint: /health/retraining
+    metrics_endpoint: /metrics/retraining
+  scheduler:
+    enabled: true
+    job_name: daily_model_retraining
+logging:
+  level: INFO
+  log_rotation_days: 7
+  logs_path: D:/OmniCore/logs/retraining
+  max_log_files: 10
+model_storage:
+  backup_path: D:/OmniCore/footballai/models/backups
+  max_versions_to_keep: 5
+  path: D:/OmniCore/footballai/models
+models:
+  cnn:
+    batch_size: 32
+    enabled: true
+    epochs: 100
+    learning_rate: 0.0013751943965451803
+  lstm:
+    batch_size: 32
+    enabled: true
+    epochs: 100
+    learning_rate: 0.001311404534790391
+  transformer:
+    batch_size: 32
+    enabled: true
+    epochs: 100
+    learning_rate: 0.001
+notifications:
+  auto_rollback: true
+  backup_dir: D:/OmniCore/footballai/models/backups
+  email_recipients: []
+  enabled: true
+  features:
+    head_to_head_window: 10
+    recent_form_window: 5
+    team_stats_window: 10
+  logging:
+    level: INFO
+    log_rotation_days: 7
+    max_log_files: 10
+  max_models_to_keep: 5
+  min_accuracy_threshold: 0.65
+  models:
+    cnn:
+      batch_size: 32
+      enabled: true
+      epochs: 100
+      learning_rate: 0.001
+    lstm:
+      batch_size: 32
+      enabled: true
+      epochs: 100
+      learning_rate: 0.001
+    transformer:
+      batch_size: 32
+      enabled: true
+      epochs: 100
+      learning_rate: 0.001
+  models_dir: D:/OmniCore/footballai/models
+  notifications:
+    email_recipients: []
+    enabled: true
+    on_failure: true
+    on_success: true
+  on_failure: true
+  on_success: true
+  performance_monitoring: true
+  retrain_data_days: 30
+  retrain_schedule: daily_at_02:00
+  validation:
+    max_validation_time_minutes: 30
+    min_validation_samples: 50
+    required_metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1_score
+  validation_split: 0.2
+retraining:
+  min_accuracy_threshold: 0.65
+  retrain_data_days: 30
+  schedule: daily_at_02:00
+  validation_split: 0.2
+validation:
+  max_validation_time_minutes: 30
+  min_accuracy_threshold: 0.65
+  min_validation_samples: 50
+  required_metrics:
+  - accuracy
+  - precision
+  - recall
+  - f1_score

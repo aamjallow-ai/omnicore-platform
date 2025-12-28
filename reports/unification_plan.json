@@ -1,0 +1,2425 @@
+{
+  "metadata": {
+    "generated_at": "2025-12-21T14:43:52.591738",
+    "total_duplicate_groups": 160,
+    "files_affected": 561
+  },
+  "unification_actions": [
+    {
+      "file_name": "simple_admin_setup.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin\\simple_admin_setup.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin\\simple_admin_setup.py",
+        "D:\\OmniCore\\admin\\simple_admin_setup.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin\\simple_admin_setup.py": 55,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin\\simple_admin_setup.py": 55,
+        "D:\\OmniCore\\admin\\simple_admin_setup.py": 55
+      }
+    },
+    {
+      "file_name": "admin_config.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin\\admin_config.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin\\admin_config.json",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin\\admin_config.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin\\admin_config.json": 48,
+        "D:\\OmniCore\\admin\\admin_config.json": 48,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin\\admin_config.json": 48
+      }
+    },
+    {
+      "file_name": "__init__.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\public-apis\\scripts\\tests\\__init__.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\public-apis\\scripts\\validate\\__init__.py",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\templates\\__init__.py",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\ai_modules\\__init__.py",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\pytest_asyncio\\__init__.py",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\__init__.py",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\prediction\\__init__.py",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\cli\\__init__.py",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard\\__init__.py",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app\\__init__.py",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\__init__.py",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\core\\__init__.py",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\autonomous_system\\__init__.py",
+        "D:\\OmniCore\\admin_platform\\__init__.py",
+        "D:\\OmniCore\\brains\\__init__.py",
+        "D:\\OmniCore\\footballai\\training\\__init__.py",
+        "D:\\OmniCore\\integrations\\__init__.py",
+        "D:\\OmniCore\\synthetic_intelligence\\__init__.py",
+        "D:\\OmniCore\\synthetic_intelligence\\predictors\\__init__.py",
+        "D:\\OmniCore\\footballai\\models\\__init__.py",
+        "D:\\OmniCore\\app\\__init__.py",
+        "D:\\OmniCore\\footballai\\__init__.py",
+        "D:\\OmniCore\\models\\__init__.py",
+        "D:\\OmniCore\\integration\\__init__.py",
+        "D:\\OmniCore\\footballai\\prediction\\__init__.py",
+        "D:\\OmniCore\\src\\pipeline\\__init__.py",
+        "D:\\OmniCore\\core\\__init__.py",
+        "D:\\OmniCore\\src\\__init__.py",
+        "D:\\OmniCore\\pipeline\\__init__.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\public-apis\\scripts\\tests\\__init__.py": 55,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\public-apis\\scripts\\validate\\__init__.py": 55,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\templates\\__init__.py": 55,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\ai_modules\\__init__.py": 55,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\pytest_asyncio\\__init__.py": 55,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\__init__.py": 55,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\prediction\\__init__.py": 55,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\cli\\__init__.py": 50,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard\\__init__.py": 50,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app\\__init__.py": 50,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\__init__.py": 50,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\core\\__init__.py": 50,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\autonomous_system\\__init__.py": 50,
+        "D:\\OmniCore\\admin_platform\\__init__.py": 45,
+        "D:\\OmniCore\\brains\\__init__.py": 40,
+        "D:\\OmniCore\\footballai\\training\\__init__.py": 30,
+        "D:\\OmniCore\\integrations\\__init__.py": 30,
+        "D:\\OmniCore\\synthetic_intelligence\\__init__.py": 30,
+        "D:\\OmniCore\\synthetic_intelligence\\predictors\\__init__.py": 30,
+        "D:\\OmniCore\\footballai\\models\\__init__.py": 30,
+        "D:\\OmniCore\\app\\__init__.py": 30,
+        "D:\\OmniCore\\footballai\\__init__.py": 30,
+        "D:\\OmniCore\\models\\__init__.py": 30,
+        "D:\\OmniCore\\integration\\__init__.py": 30,
+        "D:\\OmniCore\\footballai\\prediction\\__init__.py": 25,
+        "D:\\OmniCore\\src\\pipeline\\__init__.py": 25,
+        "D:\\OmniCore\\core\\__init__.py": 25,
+        "D:\\OmniCore\\src\\__init__.py": 25,
+        "D:\\OmniCore\\pipeline\\__init__.py": 25
+      }
+    },
+    {
+      "file_name": "enhanced_predictor.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\synthetic_intelligence\\predictors\\enhanced_predictor.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\synthetic_intelligence\\predictors\\enhanced_predictor.py",
+        "D:\\OmniCore\\synthetic_intelligence\\predictors\\enhanced_predictor.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\synthetic_intelligence\\predictors\\enhanced_predictor.py": 55,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\synthetic_intelligence\\predictors\\enhanced_predictor.py": 55,
+        "D:\\OmniCore\\synthetic_intelligence\\predictors\\enhanced_predictor.py": 40
+      }
+    },
+    {
+      "file_name": "CMakeLists.txt",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\CMakeLists.txt",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\CMakeLists.txt",
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-metal\\CMakeLists.txt",
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-hip\\CMakeLists.txt",
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-blas\\CMakeLists.txt",
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cuda\\CMakeLists.txt",
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-vulkan\\CMakeLists.txt",
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-vulkan\\vulkan-shaders\\CMakeLists.txt",
+        "D:\\OmniCore\\vendors\\ollama\\CMakeLists.txt"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\CMakeLists.txt": 33,
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\CMakeLists.txt": 33,
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-metal\\CMakeLists.txt": 23,
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-hip\\CMakeLists.txt": 23,
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-blas\\CMakeLists.txt": 23,
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cuda\\CMakeLists.txt": 23,
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-vulkan\\CMakeLists.txt": 23,
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-vulkan\\vulkan-shaders\\CMakeLists.txt": 23,
+        "D:\\OmniCore\\vendors\\ollama\\CMakeLists.txt": 23
+      }
+    },
+    {
+      "file_name": "fixed_real_predictions.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAI_Admin_20251120_170809\\consolidated_data\\json_data\\fixed_real_predictions.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\fixed_real_predictions.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAI_Admin_20251120_170809\\consolidated_data\\json_data\\fixed_real_predictions.json": 43,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\fixed_real_predictions.json": 43
+      }
+    },
+    {
+      "file_name": "meta.yaml",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\d7f4d3a56a1d491ba8fd612652051523\\meta.yaml",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\f84603131e2249c7bed8a9729152ad24\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\4ab6b4d2ca3d470ba1bf1fca0a9ab791\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\9a636b6c252a4c9db9b97beecd2fa5f1\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\b6cc7a4b6e30498bb0ff568916a8ff88\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\5504ea36a8434c2aa3869156e7a31f75\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\1d30153f7ef54a68b0fcf2031f194239\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\a40628752ac741fea65b0d5e70e9eb1c\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\3a615a002be04133bf5feb900931b819\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\1cfdbd9d3d9b40ac8f3483ae1c0227e0\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\ae753e14a5b84c0d94c408b2be48b698\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\a40628752ac741fea65b0d5e70e9eb1c\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\3f615045e56b4beeaa809898f449dec0\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\4369a22fa85342d2b04aef3718e4aecb\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\a93436d5fd444953b484239254197604\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\e117d713fc2b41bf850d4a13ccb8f118\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\ff8dc0f5e1bd459b8958c6ac346fd182\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\0172763c2e8d476d9e07d38792bd7eb2\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\4369a22fa85342d2b04aef3718e4aecb\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\d95fe9b9b6734a22866aafb365267254\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\3a615a002be04133bf5feb900931b819\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\1cfdbd9d3d9b40ac8f3483ae1c0227e0\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\d95fe9b9b6734a22866aafb365267254\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\39e50bad9d7f4e7b8726aa3f517fa213\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\08f2a3b44db640ba925944111716467a\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\4ab6b4d2ca3d470ba1bf1fca0a9ab791\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\d6cf50d105fd499894b1368c3839dde9\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\98674adc1cfa44a0bff1066dc72840df\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\39e50bad9d7f4e7b8726aa3f517fa213\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\ae753e14a5b84c0d94c408b2be48b698\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\a93436d5fd444953b484239254197604\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\4ee45eccc35343a8b4d229f2ca8f0fbd\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\d7f4d3a56a1d491ba8fd612652051523\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\3f615045e56b4beeaa809898f449dec0\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\9a636b6c252a4c9db9b97beecd2fa5f1\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\0d708c2d9835412794fdacf4186cccc3\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\08f2a3b44db640ba925944111716467a\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\ff8dc0f5e1bd459b8958c6ac346fd182\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\98674adc1cfa44a0bff1066dc72840df\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\9c7161647f344dc1bd3b4157a05d3e49\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\3a0f982dfc0a4574bf2b6dddafda2ea1\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\e56c781d76264757bbb31260404bdf72\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\f1cc01bc849946abbe436a8a5e950b32\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\d6cf50d105fd499894b1368c3839dde9\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\da0b6d18ae534c818c50fbe2c3fb7486\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\4ee45eccc35343a8b4d229f2ca8f0fbd\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\f1cc01bc849946abbe436a8a5e950b32\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\1d30153f7ef54a68b0fcf2031f194239\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\0172763c2e8d476d9e07d38792bd7eb2\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\9c7161647f344dc1bd3b4157a05d3e49\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\e117d713fc2b41bf850d4a13ccb8f118\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\b6cc7a4b6e30498bb0ff568916a8ff88\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\e56c781d76264757bbb31260404bdf72\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\e6fa186f17114289be3d0556b8d30751\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\3a0f982dfc0a4574bf2b6dddafda2ea1\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\01ef4c64a24243e3b1bd5ac5a1c62717\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\5504ea36a8434c2aa3869156e7a31f75\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\01ef4c64a24243e3b1bd5ac5a1c62717\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\0d708c2d9835412794fdacf4186cccc3\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\f84603131e2249c7bed8a9729152ad24\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\da0b6d18ae534c818c50fbe2c3fb7486\\meta.yaml",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\e6fa186f17114289be3d0556b8d30751\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\0d708c2d9835412794fdacf4186cccc3\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\4369a22fa85342d2b04aef3718e4aecb\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\da0b6d18ae534c818c50fbe2c3fb7486\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\1cfdbd9d3d9b40ac8f3483ae1c0227e0\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\01ef4c64a24243e3b1bd5ac5a1c62717\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\a93436d5fd444953b484239254197604\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\98674adc1cfa44a0bff1066dc72840df\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\39e50bad9d7f4e7b8726aa3f517fa213\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\0172763c2e8d476d9e07d38792bd7eb2\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\d95fe9b9b6734a22866aafb365267254\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\f84603131e2249c7bed8a9729152ad24\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\3f615045e56b4beeaa809898f449dec0\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\d6cf50d105fd499894b1368c3839dde9\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\d7f4d3a56a1d491ba8fd612652051523\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\5504ea36a8434c2aa3869156e7a31f75\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\e117d713fc2b41bf850d4a13ccb8f118\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\ff8dc0f5e1bd459b8958c6ac346fd182\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\3a0f982dfc0a4574bf2b6dddafda2ea1\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\3a615a002be04133bf5feb900931b819\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\e6fa186f17114289be3d0556b8d30751\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\f1cc01bc849946abbe436a8a5e950b32\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\08f2a3b44db640ba925944111716467a\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\9c7161647f344dc1bd3b4157a05d3e49\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\ae753e14a5b84c0d94c408b2be48b698\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\1d30153f7ef54a68b0fcf2031f194239\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\b6cc7a4b6e30498bb0ff568916a8ff88\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\4ee45eccc35343a8b4d229f2ca8f0fbd\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\4ab6b4d2ca3d470ba1bf1fca0a9ab791\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\a40628752ac741fea65b0d5e70e9eb1c\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\e56c781d76264757bbb31260404bdf72\\meta.yaml",
+        "D:\\OmniCore\\mlruns\\0\\9a636b6c252a4c9db9b97beecd2fa5f1\\meta.yaml"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\d7f4d3a56a1d491ba8fd612652051523\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\f84603131e2249c7bed8a9729152ad24\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\4ab6b4d2ca3d470ba1bf1fca0a9ab791\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\9a636b6c252a4c9db9b97beecd2fa5f1\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\b6cc7a4b6e30498bb0ff568916a8ff88\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\5504ea36a8434c2aa3869156e7a31f75\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\1d30153f7ef54a68b0fcf2031f194239\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\a40628752ac741fea65b0d5e70e9eb1c\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\3a615a002be04133bf5feb900931b819\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\1cfdbd9d3d9b40ac8f3483ae1c0227e0\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\ae753e14a5b84c0d94c408b2be48b698\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\a40628752ac741fea65b0d5e70e9eb1c\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\3f615045e56b4beeaa809898f449dec0\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\4369a22fa85342d2b04aef3718e4aecb\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\a93436d5fd444953b484239254197604\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\e117d713fc2b41bf850d4a13ccb8f118\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\ff8dc0f5e1bd459b8958c6ac346fd182\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\0172763c2e8d476d9e07d38792bd7eb2\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\4369a22fa85342d2b04aef3718e4aecb\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\d95fe9b9b6734a22866aafb365267254\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\3a615a002be04133bf5feb900931b819\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\1cfdbd9d3d9b40ac8f3483ae1c0227e0\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\d95fe9b9b6734a22866aafb365267254\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\39e50bad9d7f4e7b8726aa3f517fa213\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\08f2a3b44db640ba925944111716467a\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\4ab6b4d2ca3d470ba1bf1fca0a9ab791\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\d6cf50d105fd499894b1368c3839dde9\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\98674adc1cfa44a0bff1066dc72840df\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\39e50bad9d7f4e7b8726aa3f517fa213\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\ae753e14a5b84c0d94c408b2be48b698\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\a93436d5fd444953b484239254197604\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\4ee45eccc35343a8b4d229f2ca8f0fbd\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\d7f4d3a56a1d491ba8fd612652051523\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\3f615045e56b4beeaa809898f449dec0\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\9a636b6c252a4c9db9b97beecd2fa5f1\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\0d708c2d9835412794fdacf4186cccc3\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\08f2a3b44db640ba925944111716467a\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\ff8dc0f5e1bd459b8958c6ac346fd182\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\98674adc1cfa44a0bff1066dc72840df\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\9c7161647f344dc1bd3b4157a05d3e49\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\3a0f982dfc0a4574bf2b6dddafda2ea1\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\e56c781d76264757bbb31260404bdf72\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\f1cc01bc849946abbe436a8a5e950b32\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\d6cf50d105fd499894b1368c3839dde9\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\da0b6d18ae534c818c50fbe2c3fb7486\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\4ee45eccc35343a8b4d229f2ca8f0fbd\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\f1cc01bc849946abbe436a8a5e950b32\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\1d30153f7ef54a68b0fcf2031f194239\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\0172763c2e8d476d9e07d38792bd7eb2\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\9c7161647f344dc1bd3b4157a05d3e49\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\e117d713fc2b41bf850d4a13ccb8f118\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\b6cc7a4b6e30498bb0ff568916a8ff88\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\e56c781d76264757bbb31260404bdf72\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\e6fa186f17114289be3d0556b8d30751\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\3a0f982dfc0a4574bf2b6dddafda2ea1\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\01ef4c64a24243e3b1bd5ac5a1c62717\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\5504ea36a8434c2aa3869156e7a31f75\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\01ef4c64a24243e3b1bd5ac5a1c62717\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\0d708c2d9835412794fdacf4186cccc3\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\f84603131e2249c7bed8a9729152ad24\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\da0b6d18ae534c818c50fbe2c3fb7486\\meta.yaml": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\mlruns\\0\\e6fa186f17114289be3d0556b8d30751\\meta.yaml": 38,
+        "D:\\OmniCore\\mlruns\\0\\0d708c2d9835412794fdacf4186cccc3\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\4369a22fa85342d2b04aef3718e4aecb\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\da0b6d18ae534c818c50fbe2c3fb7486\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\1cfdbd9d3d9b40ac8f3483ae1c0227e0\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\01ef4c64a24243e3b1bd5ac5a1c62717\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\a93436d5fd444953b484239254197604\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\98674adc1cfa44a0bff1066dc72840df\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\39e50bad9d7f4e7b8726aa3f517fa213\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\0172763c2e8d476d9e07d38792bd7eb2\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\d95fe9b9b6734a22866aafb365267254\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\f84603131e2249c7bed8a9729152ad24\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\3f615045e56b4beeaa809898f449dec0\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\d6cf50d105fd499894b1368c3839dde9\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\d7f4d3a56a1d491ba8fd612652051523\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\5504ea36a8434c2aa3869156e7a31f75\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\e117d713fc2b41bf850d4a13ccb8f118\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\ff8dc0f5e1bd459b8958c6ac346fd182\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\3a0f982dfc0a4574bf2b6dddafda2ea1\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\3a615a002be04133bf5feb900931b819\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\e6fa186f17114289be3d0556b8d30751\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\f1cc01bc849946abbe436a8a5e950b32\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\08f2a3b44db640ba925944111716467a\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\9c7161647f344dc1bd3b4157a05d3e49\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\ae753e14a5b84c0d94c408b2be48b698\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\1d30153f7ef54a68b0fcf2031f194239\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\b6cc7a4b6e30498bb0ff568916a8ff88\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\4ee45eccc35343a8b4d229f2ca8f0fbd\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\4ab6b4d2ca3d470ba1bf1fca0a9ab791\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\a40628752ac741fea65b0d5e70e9eb1c\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\e56c781d76264757bbb31260404bdf72\\meta.yaml": 18,
+        "D:\\OmniCore\\mlruns\\0\\9a636b6c252a4c9db9b97beecd2fa5f1\\meta.yaml": 18
+      }
+    },
+    {
+      "file_name": "cache.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\server\\internal\\cache\\blob\\cache.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\runner\\llamarunner\\cache.go",
+        "D:\\OmniCore\\vendors\\ollama\\kvcache\\cache.go",
+        "D:\\OmniCore\\vendors\\ollama\\runner\\ollamarunner\\cache.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\server\\internal\\cache\\blob\\cache.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\runner\\llamarunner\\cache.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\kvcache\\cache.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\runner\\ollamarunner\\cache.go": 35
+      }
+    },
+    {
+      "file_name": "server_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\llm\\server_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\app\\server\\server_test.go",
+        "D:\\OmniCore\\vendors\\ollama\\server\\internal\\registry\\server_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\llm\\server_test.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\app\\server\\server_test.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\server\\internal\\registry\\server_test.go": 35
+      }
+    },
+    {
+      "file_name": "omnicore_matlabz_integration.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\omnicore_matlabz_integration.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\omnicore_matlabz_integration.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\omnicore_matlabz_integration.py": 65,
+        "D:\\OmniCore\\omnicore_matlabz_integration.py": 40
+      }
+    },
+    {
+      "file_name": "INTEGRATION_GUIDE.md",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin\\configs\\INTEGRATION_GUIDE.md",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin\\configs\\INTEGRATION_GUIDE.md",
+        "D:\\OmniCore\\admin\\configs\\INTEGRATION_GUIDE.md"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin\\configs\\INTEGRATION_GUIDE.md": 35,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin\\configs\\INTEGRATION_GUIDE.md": 35,
+        "D:\\OmniCore\\admin\\configs\\INTEGRATION_GUIDE.md": 35
+      }
+    },
+    {
+      "file_name": "eslint.config.js",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\eslint.config.js",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\eslint.config.js"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\eslint.config.js": 47,
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\eslint.config.js": 32
+      }
+    },
+    {
+      "file_name": "schema.sql",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\app\\store\\schema.sql",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\app\\store\\testdata\\schema.sql"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\app\\store\\schema.sql": 20,
+        "D:\\OmniCore\\vendors\\ollama\\app\\store\\testdata\\schema.sql": 20
+      }
+    },
+    {
+      "file_name": "README.md",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\public-apis\\README.md",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\public-apis\\scripts\\README.md",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\README.md",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\docs\\README.md",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\README.md",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\README.md",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\processed\\README.md",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\raw\\README.md",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\cli\\README.md",
+        "D:\\OmniCore\\vendors\\ollama\\README.md",
+        "D:\\OmniCore\\admin_platform\\README.md",
+        "D:\\OmniCore\\vendors\\ollama\\app\\webview\\README.md",
+        "D:\\OmniCore\\vendors\\ollama\\docs\\tools\\extract-examples\\README.md",
+        "D:\\OmniCore\\vendors\\ollama\\llama\\README.md",
+        "D:\\OmniCore\\vendors\\ollama\\runner\\README.md",
+        "D:\\OmniCore\\vendors\\ollama\\cmd\\bench\\README.md",
+        "D:\\OmniCore\\vendors\\ollama\\api\\examples\\README.md",
+        "D:\\OmniCore\\vendors\\ollama\\docs\\README.md",
+        "D:\\OmniCore\\vendors\\ollama\\integration\\README.md",
+        "D:\\OmniCore\\vendors\\ollama\\app\\README.md"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\public-apis\\README.md": 65,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\public-apis\\scripts\\README.md": 45,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\README.md": 45,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\docs\\README.md": 40,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\README.md": 40,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\README.md": 40,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\processed\\README.md": 40,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\raw\\README.md": 40,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\cli\\README.md": 40,
+        "D:\\OmniCore\\vendors\\ollama\\README.md": 35,
+        "D:\\OmniCore\\admin_platform\\README.md": 35,
+        "D:\\OmniCore\\vendors\\ollama\\app\\webview\\README.md": 25,
+        "D:\\OmniCore\\vendors\\ollama\\docs\\tools\\extract-examples\\README.md": 25,
+        "D:\\OmniCore\\vendors\\ollama\\llama\\README.md": 25,
+        "D:\\OmniCore\\vendors\\ollama\\runner\\README.md": 25,
+        "D:\\OmniCore\\vendors\\ollama\\cmd\\bench\\README.md": 25,
+        "D:\\OmniCore\\vendors\\ollama\\api\\examples\\README.md": 25,
+        "D:\\OmniCore\\vendors\\ollama\\docs\\README.md": 25,
+        "D:\\OmniCore\\vendors\\ollama\\integration\\README.md": 25,
+        "D:\\OmniCore\\vendors\\ollama\\app\\README.md": 25
+      }
+    },
+    {
+      "file_name": "requirements.txt",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\FootballAIPro_Package\\requirements.txt",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\public-apis\\scripts\\requirements.txt",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\requirements.txt",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\docker\\requirements.txt",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\backup_20251025_230957\\requirements.txt",
+        "D:\\OmniCore\\admin_platform\\requirements.txt",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\requirements.txt",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\requirements.txt",
+        "D:\\OmniCore\\requirements.txt"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\FootballAIPro_Package\\requirements.txt": 43,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\public-apis\\scripts\\requirements.txt": 43,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\requirements.txt": 38,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\docker\\requirements.txt": 38,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\backup_20251025_230957\\requirements.txt": 38,
+        "D:\\OmniCore\\admin_platform\\requirements.txt": 33,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\requirements.txt": 33,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\requirements.txt": 33,
+        "D:\\OmniCore\\requirements.txt": 18
+      }
+    },
+    {
+      "file_name": "cpu-feats.cpp",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\arch\\x86\\cpu-feats.cpp",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\arch\\arm\\cpu-feats.cpp"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\arch\\x86\\cpu-feats.cpp": 42,
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\arch\\arm\\cpu-feats.cpp": 32
+      }
+    },
+    {
+      "file_name": "qwen3coder.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\qwen3coder.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\qwen3coder.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\qwen3coder.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\qwen3coder.go": 35
+      }
+    },
+    {
+      "file_name": "config.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\envconfig\\config.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\fs\\config.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\envconfig\\config.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\fs\\config.go": 35
+      }
+    },
+    {
+      "file_name": "main.tsx",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\src\\main.tsx",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\src\\main.tsx"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\src\\main.tsx": 45,
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\src\\main.tsx": 30
+      }
+    },
+    {
+      "file_name": "package.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\package.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\package.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\package.json": 43,
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\package.json": 28
+      }
+    },
+    {
+      "file_name": "realtime.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\synthetic_intelligence\\predictors\\realtime.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\synthetic_intelligence\\predictors\\realtime.py",
+        "D:\\OmniCore\\synthetic_intelligence\\predictors\\realtime.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\synthetic_intelligence\\predictors\\realtime.py": 45,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\synthetic_intelligence\\predictors\\realtime.py": 45,
+        "D:\\OmniCore\\synthetic_intelligence\\predictors\\realtime.py": 30
+      }
+    },
+    {
+      "file_name": "models.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\models\\models.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\llama\\llama.cpp\\src\\models\\models.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\models.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\llama\\llama.cpp\\src\\models\\models.go": 35
+      }
+    },
+    {
+      "file_name": "model_text.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\models\\gemma3n\\model_text.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\mistral3\\model_text.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\gemma3\\model_text.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\llama4\\model_text.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen25vl\\model_text.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen3vl\\model_text.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\deepseekocr\\model_text.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\mllama\\model_text.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\gemma3n\\model_text.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\mistral3\\model_text.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\gemma3\\model_text.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\llama4\\model_text.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen25vl\\model_text.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen3vl\\model_text.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\deepseekocr\\model_text.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\mllama\\model_text.go": 35
+      }
+    },
+    {
+      "file_name": "scheduler.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app\\scheduler.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\app\\scheduler.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app\\scheduler.py": 60,
+        "D:\\OmniCore\\app\\scheduler.py": 40
+      }
+    },
+    {
+      "file_name": "template_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\template\\template_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\thinking\\template_test.go",
+        "D:\\OmniCore\\vendors\\ollama\\tools\\template_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\template\\template_test.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\thinking\\template_test.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\tools\\template_test.go": 35
+      }
+    },
+    {
+      "file_name": "model.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\models\\deepseek2\\model.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\mllama\\model.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\gemma3n\\model.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen3\\model.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\llama4\\model.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\nomicbert\\model.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen3vl\\model.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\gemma2\\model.go",
+        "D:\\OmniCore\\vendors\\ollama\\server\\model.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\llama\\model.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\gemma3\\model.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen2\\model.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\deepseekocr\\model.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen25vl\\model.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\gptoss\\model.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\model.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\mistral3\\model.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\deepseek2\\model.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\mllama\\model.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\gemma3n\\model.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen3\\model.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\llama4\\model.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\nomicbert\\model.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen3vl\\model.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\gemma2\\model.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\server\\model.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\llama\\model.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\gemma3\\model.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen2\\model.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\deepseekocr\\model.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen25vl\\model.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\gptoss\\model.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\model.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\mistral3\\model.go": 35
+      }
+    },
+    {
+      "file_name": "real_matches.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\real_matches.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\real\\real_matches.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\real_matches.json": 53,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\real\\real_matches.json": 53
+      }
+    },
+    {
+      "file_name": "repack.cpp",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\arch\\arm\\repack.cpp",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\arch\\x86\\repack.cpp",
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\repack.cpp"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\arch\\arm\\repack.cpp": 52,
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\arch\\x86\\repack.cpp": 52,
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\repack.cpp": 42
+      }
+    },
+    {
+      "file_name": "security.py",
+      "master_file": "D:\\OmniCore\\admin_platform\\security.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\core\\security.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_platform\\security.py": 45,
+        "D:\\OmniCore\\core\\security.py": 30
+      }
+    },
+    {
+      "file_name": "admin_level_data_pipeline.py",
+      "master_file": "D:\\OmniCore\\admin_level_data_pipeline.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_level_data_pipeline.py",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin_level_data_pipeline.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_level_data_pipeline.py": 60,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_level_data_pipeline.py": 55,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin_level_data_pipeline.py": 55
+      }
+    },
+    {
+      "file_name": "CONTRIBUTING.md",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\public-apis\\CONTRIBUTING.md",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\CONTRIBUTING.md",
+        "D:\\OmniCore\\vendors\\ollama\\CONTRIBUTING.md"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\public-apis\\CONTRIBUTING.md": 45,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\CONTRIBUTING.md": 40,
+        "D:\\OmniCore\\vendors\\ollama\\CONTRIBUTING.md": 25
+      }
+    },
+    {
+      "file_name": "olmo3.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\olmo3.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\olmo3.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\olmo3.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\olmo3.go": 35
+      }
+    },
+    {
+      "file_name": "system_monitor.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\system_monitor.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\system_monitor.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\system_monitor.py": 65,
+        "D:\\OmniCore\\system_monitor.py": 30
+      }
+    },
+    {
+      "file_name": "monitoring_config.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAI_Admin_20251120_170809\\consolidated_data\\json_data\\monitoring_config.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\monitoring_config.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAI_Admin_20251120_170809\\consolidated_data\\json_data\\monitoring_config.json": 43,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\monitoring_config.json": 43
+      }
+    },
+    {
+      "file_name": "images.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\server\\images.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\imageproc\\images.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\server\\images.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\model\\imageproc\\images.go": 35
+      }
+    },
+    {
+      "file_name": "CountryService.java",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\src\\main\\java\\eu\\fayder\\restcountries\\v1\\rest\\CountryService.java",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\src\\main\\java\\eu\\fayder\\restcountries\\v2\\rest\\CountryService.java"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\src\\main\\java\\eu\\fayder\\restcountries\\v1\\rest\\CountryService.java": 40,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\src\\main\\java\\eu\\fayder\\restcountries\\v2\\rest\\CountryService.java": 40
+      }
+    },
+    {
+      "file_name": "CountryServiceTest.java",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\src\\test\\java\\eu\\fayder\\restcountries\\v1\\CountryServiceTest.java",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\src\\test\\java\\eu\\fayder\\restcountries\\v2\\CountryServiceTest.java"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\src\\test\\java\\eu\\fayder\\restcountries\\v1\\CountryServiceTest.java": 40,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\src\\test\\java\\eu\\fayder\\restcountries\\v2\\CountryServiceTest.java": 40
+      }
+    },
+    {
+      "file_name": "manifest.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\server\\internal\\manifest\\manifest.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\server\\manifest.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\server\\internal\\manifest\\manifest.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\server\\manifest.go": 35
+      }
+    },
+    {
+      "file_name": "api_fixtures.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\api_fixtures.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\api_football\\api_fixtures.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\api_fixtures.json": 43,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\api_football\\api_fixtures.json": 43
+      }
+    },
+    {
+      "file_name": "monitor_config.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\ci_cd\\monitoring\\monitor_config.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\ci_cd\\monitor_config.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\ci_cd\\monitoring\\monitor_config.json": 43,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\ci_cd\\monitor_config.json": 43
+      }
+    },
+    {
+      "file_name": "reader.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\fs\\gguf\\reader.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\convert\\reader.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\fs\\gguf\\reader.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\convert\\reader.go": 35
+      }
+    },
+    {
+      "file_name": "index.css",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\src\\index.css",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\src\\index.css"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\src\\index.css": 35,
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\src\\index.css": 20
+      }
+    },
+    {
+      "file_name": "qwen3vl.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\qwen3vl.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\qwen3vl.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\qwen3vl.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\qwen3vl.go": 35
+      }
+    },
+    {
+      "file_name": "system_integration.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAI_Admin_20251120_170809\\system_integration.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\system_integration.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAI_Admin_20251120_170809\\system_integration.py": 60,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\system_integration.py": 60
+      }
+    },
+    {
+      "file_name": "quantization_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\server\\quantization_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\integration\\quantization_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\server\\quantization_test.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\integration\\quantization_test.go": 35
+      }
+    },
+    {
+      "file_name": "Country.java",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\src\\main\\java\\eu\\fayder\\restcountries\\v2\\domain\\Country.java",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\src\\main\\java\\eu\\fayder\\restcountries\\v1\\domain\\Country.java"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\src\\main\\java\\eu\\fayder\\restcountries\\v2\\domain\\Country.java": 40,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\src\\main\\java\\eu\\fayder\\restcountries\\v1\\domain\\Country.java": 40
+      }
+    },
+    {
+      "file_name": "vite.config.ts",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\vite.config.ts",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\vite.config.ts"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\vite.config.ts": 47,
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\vite.config.ts": 32
+      }
+    },
+    {
+      "file_name": "admin_access_package.json",
+      "master_file": "D:\\OmniCore\\admin\\configs\\admin_access_package.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin\\configs\\admin_access_package.json",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin\\configs\\admin_access_package.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin\\configs\\admin_access_package.json": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin\\configs\\admin_access_package.json": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin\\configs\\admin_access_package.json": 38
+      }
+    },
+    {
+      "file_name": "index.html",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\src\\main\\webapp\\index.html",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\reports\\dashboard\\index.html",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\static\\index.html",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\index.html",
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\index.html"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\src\\main\\webapp\\index.html": 48,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\reports\\dashboard\\index.html": 48,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\static\\index.html": 48,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\index.html": 43,
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\index.html": 28
+      }
+    },
+    {
+      "file_name": "qwen3coder_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\qwen3coder_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\qwen3coder_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\qwen3coder_test.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\qwen3coder_test.go": 35
+      }
+    },
+    {
+      "file_name": "package-lock.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\package-lock.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\package-lock.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\package-lock.json": 63,
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\package-lock.json": 48
+      }
+    },
+    {
+      "file_name": "gguf_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\fs\\ggml\\gguf_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\fs\\gguf\\gguf_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\fs\\ggml\\gguf_test.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\fs\\gguf\\gguf_test.go": 35
+      }
+    },
+    {
+      "file_name": "embed.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\models\\bert\\embed.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\gemma3\\embed.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen3\\embed.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\bert\\embed.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\gemma3\\embed.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen3\\embed.go": 35
+      }
+    },
+    {
+      "file_name": "name.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\server\\internal\\internal\\names\\name.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\types\\model\\name.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\server\\internal\\internal\\names\\name.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\types\\model\\name.go": 35
+      }
+    },
+    {
+      "file_name": "advanced_analytics.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app\\advanced_analytics.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\app\\advanced_analytics.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app\\advanced_analytics.py": 50,
+        "D:\\OmniCore\\app\\advanced_analytics.py": 30
+      }
+    },
+    {
+      "file_name": "auth.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\server\\auth.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\auth\\auth.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\server\\auth.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\auth\\auth.go": 35
+      }
+    },
+    {
+      "file_name": "jupyterlab.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\env_clean\\etc\\jupyter\\jupyter_server_config.d\\jupyterlab.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\env_clean\\etc\\jupyter\\jupyter_notebook_config.d\\jupyterlab.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\env_clean\\etc\\jupyter\\jupyter_server_config.d\\jupyterlab.json": 43,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\env_clean\\etc\\jupyter\\jupyter_notebook_config.d\\jupyterlab.json": 43
+      }
+    },
+    {
+      "file_name": "config.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAI_Admin_20251120_170809\\synthetic_intelligence\\config.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\core\\config.py",
+        "D:\\OmniCore\\core\\config.py",
+        "D:\\OmniCore\\src\\config.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAI_Admin_20251120_170809\\synthetic_intelligence\\config.py": 50,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\core\\config.py": 50,
+        "D:\\OmniCore\\core\\config.py": 25,
+        "D:\\OmniCore\\src\\config.py": 25
+      }
+    },
+    {
+      "file_name": "ADMIN_SETUP_SUMMARY.md",
+      "master_file": "D:\\OmniCore\\admin\\ADMIN_SETUP_SUMMARY.md",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin\\ADMIN_SETUP_SUMMARY.md",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin\\ADMIN_SETUP_SUMMARY.md"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin\\ADMIN_SETUP_SUMMARY.md": 35,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin\\ADMIN_SETUP_SUMMARY.md": 35,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin\\ADMIN_SETUP_SUMMARY.md": 35
+      }
+    },
+    {
+      "file_name": "football_predictor.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\prediction\\football_predictor.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\footballai\\prediction\\football_predictor.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\prediction\\football_predictor.py": 55,
+        "D:\\OmniCore\\footballai\\prediction\\football_predictor.py": 35
+      }
+    },
+    {
+      "file_name": "tools.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\app\\tools\\tools.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\tools\\tools.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\app\\tools\\tools.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\tools\\tools.go": 35
+      }
+    },
+    {
+      "file_name": "monitoring_system.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\monitoring_system.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\ci_cd\\monitoring_system.py",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\deployment\\monitoring_system.py",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\deployment\\monitoring_system.py",
+        "D:\\OmniCore\\deployment\\monitoring_system.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\monitoring_system.py": 65,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\ci_cd\\monitoring_system.py": 60,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\deployment\\monitoring_system.py": 55,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\deployment\\monitoring_system.py": 55,
+        "D:\\OmniCore\\deployment\\monitoring_system.py": 35
+      }
+    },
+    {
+      "file_name": "run_all.py",
+      "master_file": "D:\\OmniCore\\synthetic_intelligence\\run_all.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\run_all.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\synthetic_intelligence\\run_all.py": 30,
+        "D:\\OmniCore\\run_all.py": 25
+      }
+    },
+    {
+      "file_name": "openai.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\middleware\\openai.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\openai\\openai.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\middleware\\openai.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\openai\\openai.go": 45
+      }
+    },
+    {
+      "file_name": "build_dummy_tf.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\models\\build_dummy_tf.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\models\\build_dummy_tf.py",
+        "D:\\OmniCore\\models\\build_dummy_tf.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\models\\build_dummy_tf.py": 45,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\models\\build_dummy_tf.py": 45,
+        "D:\\OmniCore\\models\\build_dummy_tf.py": 30
+      }
+    },
+    {
+      "file_name": "openai_encoding_format_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\middleware\\openai_encoding_format_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\openai\\openai_encoding_format_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\middleware\\openai_encoding_format_test.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\openai\\openai_encoding_format_test.go": 35
+      }
+    },
+    {
+      "file_name": "main.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\autonomous_system\\main.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_platform\\main.py",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\absolute\\path\\to\\fastapi_app\\main.py",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\main.py",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\backup_20251025_230957\\main.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\autonomous_system\\main.py": 55,
+        "D:\\OmniCore\\admin_platform\\main.py": 50,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\absolute\\path\\to\\fastapi_app\\main.py": 50,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\main.py": 50,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\backup_20251025_230957\\main.py": 50
+      }
+    },
+    {
+      "file_name": "admin_setup_config.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin\\configs\\admin_setup_config.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin\\configs\\admin_setup_config.json",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin\\configs\\admin_setup_config.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin\\configs\\admin_setup_config.json": 38,
+        "D:\\OmniCore\\admin\\configs\\admin_setup_config.json": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin\\configs\\admin_setup_config.json": 38
+      }
+    },
+    {
+      "file_name": "omnicore.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\core\\omnicore.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\core\\omnicore.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\core\\omnicore.py": 65,
+        "D:\\OmniCore\\core\\omnicore.py": 40
+      }
+    },
+    {
+      "file_name": "hybrid_ensemble.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\prediction\\hybrid_ensemble.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\footballai\\prediction\\hybrid_ensemble.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\prediction\\hybrid_ensemble.py": 55,
+        "D:\\OmniCore\\footballai\\prediction\\hybrid_ensemble.py": 40
+      }
+    },
+    {
+      "file_name": "olmo3_think_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\olmo3_think_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\olmo3_think_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\olmo3_think_test.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\olmo3_think_test.go": 35
+      }
+    },
+    {
+      "file_name": "omnicore_integration.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\backup_20251025_230957\\omnicore_integration.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAI_Admin_20251120_170809\\ai_architecture\\omnicore_integration.py",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\omnicore_integration.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\backup_20251025_230957\\omnicore_integration.py": 60,
+        "D:\\OmniCore\\admin_backups\\FootballAI_Admin_20251120_170809\\ai_architecture\\omnicore_integration.py": 60,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\omnicore_integration.py": 55
+      }
+    },
+    {
+      "file_name": "optimization_report_20251120_131938.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\optimization_report_20251120_131938.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\optimization_report_20251120_131938.json",
+        "D:\\OmniCore\\optimization_report_20251120_131938.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\optimization_report_20251120_131938.json": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\optimization_report_20251120_131938.json": 38,
+        "D:\\OmniCore\\optimization_report_20251120_131938.json": 18
+      }
+    },
+    {
+      "file_name": "image.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\app\\store\\image.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\runner\\llamarunner\\image.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\app\\store\\image.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\runner\\llamarunner\\image.go": 35
+      }
+    },
+    {
+      "file_name": "runner.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\runner\\llamarunner\\runner.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\runner\\ollamarunner\\runner.go",
+        "D:\\OmniCore\\vendors\\ollama\\discover\\runner.go",
+        "D:\\OmniCore\\vendors\\ollama\\runner\\runner.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\runner\\llamarunner\\runner.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\runner\\ollamarunner\\runner.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\discover\\runner.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\runner\\runner.go": 35
+      }
+    },
+    {
+      "file_name": "process_image.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen25vl\\process_image.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\llama4\\process_image.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\gemma3\\process_image.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\mllama\\process_image.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen25vl\\process_image.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\llama4\\process_image.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\gemma3\\process_image.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\mllama\\process_image.go": 35
+      }
+    },
+    {
+      "file_name": "test_optimization.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\tests\\test_optimization.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\tests\\test_optimization.py",
+        "D:\\OmniCore\\tests\\test_optimization.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\tests\\test_optimization.py": 55,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\tests\\test_optimization.py": 55,
+        "D:\\OmniCore\\tests\\test_optimization.py": 40
+      }
+    },
+    {
+      "file_name": "llama.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\llama\\llama.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\llama\\llama.cpp\\src\\llama.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\llama\\llama.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\llama\\llama.cpp\\src\\llama.go": 35
+      }
+    },
+    {
+      "file_name": "drive_access_utility.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin\\drive_access_utility.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin\\drive_access_utility.py",
+        "D:\\OmniCore\\admin\\drive_access_utility.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin\\drive_access_utility.py": 55,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin\\drive_access_utility.py": 55,
+        "D:\\OmniCore\\admin\\drive_access_utility.py": 55
+      }
+    },
+    {
+      "file_name": "live_matches.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\live_matches.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\live\\live_matches.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\live_matches.json": 43,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\live\\live_matches.json": 43
+      }
+    },
+    {
+      "file_name": "system_config.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\backup_20251025_230957\\system_config.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\system_config.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\backup_20251025_230957\\system_config.py": 50,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\system_config.py": 50
+      }
+    },
+    {
+      "file_name": "real_predictions.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAI_Admin_20251120_170809\\consolidated_data\\json_data\\real_predictions.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\real_predictions.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAI_Admin_20251120_170809\\consolidated_data\\json_data\\real_predictions.json": 43,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\real_predictions.json": 43
+      }
+    },
+    {
+      "file_name": "comprehensive_system_test.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAI_Admin_20251120_170809\\comprehensive_system_test.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\comprehensive_system_test.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAI_Admin_20251120_170809\\comprehensive_system_test.py": 60,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\comprehensive_system_test.py": 60
+      }
+    },
+    {
+      "file_name": "admin_setup_manager.py",
+      "master_file": "D:\\OmniCore\\admin\\admin_setup_manager.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin\\admin_setup_manager.py",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin\\admin_setup_manager.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin\\admin_setup_manager.py": 60,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin\\admin_setup_manager.py": 55,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin\\admin_setup_manager.py": 55
+      }
+    },
+    {
+      "file_name": "football_ai_engine.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\core\\football_ai_engine.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\core\\football_ai_engine.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\core\\football_ai_engine.py": 65,
+        "D:\\OmniCore\\core\\football_ai_engine.py": 35
+      }
+    },
+    {
+      "file_name": "unified_optimization_framework.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\unified_optimization_framework.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\unified_optimization_framework.py",
+        "D:\\OmniCore\\unified_optimization_framework.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\unified_optimization_framework.py": 55,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\unified_optimization_framework.py": 55,
+        "D:\\OmniCore\\unified_optimization_framework.py": 40
+      }
+    },
+    {
+      "file_name": "api.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app\\api.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\app\\api.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app\\api.py": 75,
+        "D:\\OmniCore\\app\\api.py": 50
+      }
+    },
+    {
+      "file_name": "parser_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\parser\\parser_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\thinking\\parser_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\parser\\parser_test.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\thinking\\parser_test.go": 35
+      }
+    },
+    {
+      "file_name": "backend.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\ml\\backend.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\backend.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\backend.go": 35
+      }
+    },
+    {
+      "file_name": "predict.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app\\predict.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\app\\predict.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app\\predict.py": 60,
+        "D:\\OmniCore\\app\\predict.py": 40
+      }
+    },
+    {
+      "file_name": "data_ingestion.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\data_ingestion.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\core\\data_ingestion.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\data_ingestion.py": 65,
+        "D:\\OmniCore\\core\\data_ingestion.py": 30
+      }
+    },
+    {
+      "file_name": "etl.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app\\etl.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\app\\etl.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app\\etl.py": 65,
+        "D:\\OmniCore\\app\\etl.py": 40
+      }
+    },
+    {
+      "file_name": "app.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\app\\cmd\\app\\app.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\app\\cmd\\app\\app.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app.go": 35
+      }
+    },
+    {
+      "file_name": "qwen3vl_nonthinking_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\qwen3vl_nonthinking_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\qwen3vl_nonthinking_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\qwen3vl_nonthinking_test.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\qwen3vl_nonthinking_test.go": 45
+      }
+    },
+    {
+      "file_name": "gguf.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\fs\\ggml\\gguf.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\fs\\gguf\\gguf.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\fs\\ggml\\gguf.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\fs\\gguf\\gguf.go": 35
+      }
+    },
+    {
+      "file_name": "manifest.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\models\\runs\\manifest.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\models\\runs\\manifest.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\models\\runs\\manifest.json": 48,
+        "D:\\OmniCore\\models\\runs\\manifest.json": 23
+      }
+    },
+    {
+      "file_name": "logprob.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\runner\\common\\logprob.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\server\\logprob.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\runner\\common\\logprob.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\server\\logprob.go": 35
+      }
+    },
+    {
+      "file_name": "changelog.json",
+      "master_file": "D:\\OmniCore\\monitoring\\changelog.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\Exports\\Daily\\changelog.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\monitoring\\changelog.json": 23,
+        "D:\\OmniCore\\Exports\\Daily\\changelog.json": 23
+      }
+    },
+    {
+      "file_name": "template.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\template\\template.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\thinking\\template.go",
+        "D:\\OmniCore\\vendors\\ollama\\tools\\template.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\template\\template.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\thinking\\template.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\tools\\template.go": 35
+      }
+    },
+    {
+      "file_name": "health_monitor.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\ci_cd\\monitoring\\health_monitor.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\ci_cd\\health_monitor.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\ci_cd\\monitoring\\health_monitor.py": 60,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\ci_cd\\health_monitor.py": 60
+      }
+    },
+    {
+      "file_name": "openai_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\middleware\\openai_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\openai\\openai_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\middleware\\openai_test.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\openai\\openai_test.go": 35
+      }
+    },
+    {
+      "file_name": "olmo3_think.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\olmo3_think.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\olmo3_think.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\olmo3_think.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\olmo3_think.go": 35
+      }
+    },
+    {
+      "file_name": "process_image_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\models\\mllama\\process_image_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\llama4\\process_image_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\mllama\\process_image_test.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\llama4\\process_image_test.go": 35
+      }
+    },
+    {
+      "file_name": "app.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard\\app.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app.py",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\backup_20251025_230957\\app.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard\\app.py": 65,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app.py": 55,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\backup_20251025_230957\\app.py": 50
+      }
+    },
+    {
+      "file_name": "orchestrator_output.txt",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\orchestrator_output.txt",
+      "duplicate_files": [
+        "D:\\OmniCore\\orchestrator_output.txt"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\orchestrator_output.txt": 38,
+        "D:\\OmniCore\\orchestrator_output.txt": 18
+      }
+    },
+    {
+      "file_name": "unified_dashboard.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\unified_dashboard.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\unified_dashboard.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\unified_dashboard.py": 60,
+        "D:\\OmniCore\\unified_dashboard.py": 40
+      }
+    },
+    {
+      "file_name": "advanced_optimizer.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\models\\advanced_optimizer.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\models\\advanced_optimizer.py",
+        "D:\\OmniCore\\models\\advanced_optimizer.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\models\\advanced_optimizer.py": 55,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\models\\advanced_optimizer.py": 55,
+        "D:\\OmniCore\\models\\advanced_optimizer.py": 40
+      }
+    },
+    {
+      "file_name": "team_standings.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\team_standings.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\live\\team_standings.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\team_standings.json": 43,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\live\\team_standings.json": 43
+      }
+    },
+    {
+      "file_name": "model_vision.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen25vl\\model_vision.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\llama4\\model_vision.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\mllama\\model_vision.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen3vl\\model_vision.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\gemma3\\model_vision.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\deepseekocr\\model_vision.go",
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\mistral3\\model_vision.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen25vl\\model_vision.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\llama4\\model_vision.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\mllama\\model_vision.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen3vl\\model_vision.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\gemma3\\model_vision.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\deepseekocr\\model_vision.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\mistral3\\model_vision.go": 35
+      }
+    },
+    {
+      "file_name": "resource_manager.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\core\\resource_manager.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\core\\resource_manager.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\core\\resource_manager.py": 55,
+        "D:\\OmniCore\\core\\resource_manager.py": 30
+      }
+    },
+    {
+      "file_name": "cache_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\runner\\ollamarunner\\cache_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\server\\internal\\cache\\blob\\cache_test.go",
+        "D:\\OmniCore\\vendors\\ollama\\runner\\llamarunner\\cache_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\runner\\ollamarunner\\cache_test.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\server\\internal\\cache\\blob\\cache_test.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\runner\\llamarunner\\cache_test.go": 35
+      }
+    },
+    {
+      "file_name": "ggml.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\fs\\ggml\\ggml.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml.go",
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\fs\\ggml\\ggml.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml.go": 35
+      }
+    },
+    {
+      "file_name": "quants.c",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\arch\\x86\\quants.c",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\arch\\arm\\quants.c",
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\quants.c"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\arch\\x86\\quants.c": 40,
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\arch\\arm\\quants.c": 40,
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\quants.c": 30
+      }
+    },
+    {
+      "file_name": "docker-compose.yml",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\ci_cd\\docker-compose.yml",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\docker\\docker-compose.yml",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\docker-compose.yml"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\ci_cd\\docker-compose.yml": 43,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\docker\\docker-compose.yml": 43,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\docker-compose.yml": 43
+      }
+    },
+    {
+      "file_name": "universal_ai_framework.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\integration\\universal_ai_framework.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\integration\\universal_ai_framework.py",
+        "D:\\OmniCore\\integration\\universal_ai_framework.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\integration\\universal_ai_framework.py": 55,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\integration\\universal_ai_framework.py": 55,
+        "D:\\OmniCore\\integration\\universal_ai_framework.py": 40
+      }
+    },
+    {
+      "file_name": "metrics.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app\\metrics.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\app\\metrics.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app\\metrics.py": 60,
+        "D:\\OmniCore\\app\\metrics.py": 40
+      }
+    },
+    {
+      "file_name": "cross_system_data_pipeline.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\cross_system_data_pipeline.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\cross_system_data_pipeline.py",
+        "D:\\OmniCore\\cross_system_data_pipeline.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\cross_system_data_pipeline.py": 45,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\cross_system_data_pipeline.py": 45,
+        "D:\\OmniCore\\cross_system_data_pipeline.py": 25
+      }
+    },
+    {
+      "file_name": "pytest.ini",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\pytest.ini",
+      "duplicate_files": [
+        "D:\\OmniCore\\tests\\pytest.ini"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\pytest.ini": 40,
+        "D:\\OmniCore\\tests\\pytest.ini": 15
+      }
+    },
+    {
+      "file_name": "config.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\docker\\config.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\backup_20251025_230957\\config.json",
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\config.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\docker\\config.json": 43,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\backup_20251025_230957\\config.json": 43,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\config.json": 43
+      }
+    },
+    {
+      "file_name": "cogito.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\cogito.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\cogito.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\cogito.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\cogito.go": 35
+      }
+    },
+    {
+      "file_name": "parser.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\parser\\parser.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\thinking\\parser.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\parser\\parser.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\thinking\\parser.go": 35
+      }
+    },
+    {
+      "file_name": "admin_setup_runner.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin\\admin_setup_runner.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin\\admin_setup_runner.py",
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin\\admin_setup_runner.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin\\admin_setup_runner.py": 55,
+        "D:\\OmniCore\\admin\\admin_setup_runner.py": 55,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\admin\\admin_setup_runner.py": 55
+      }
+    },
+    {
+      "file_name": "server.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\llm\\server.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\server\\internal\\registry\\server.go",
+        "D:\\OmniCore\\vendors\\ollama\\app\\server\\server.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\llm\\server.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\server\\internal\\registry\\server.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\app\\server\\server.go": 35
+      }
+    },
+    {
+      "file_name": "omnicore_orchestrator.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\omnicore_orchestrator.py",
+      "duplicate_files": [
+        "D:\\omnicore_orchestrator.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\omnicore_orchestrator.py": 65,
+        "D:\\omnicore_orchestrator.py": 30
+      }
+    },
+    {
+      "file_name": "quantization.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\quantization.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\server\\quantization.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\quantization.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\server\\quantization.go": 35
+      }
+    },
+    {
+      "file_name": "performance_benchmark.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\benchmarks\\performance_benchmark.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\benchmarks\\performance_benchmark.py",
+        "D:\\OmniCore\\benchmarks\\performance_benchmark.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\benchmarks\\performance_benchmark.py": 55,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\benchmarks\\performance_benchmark.py": 55,
+        "D:\\OmniCore\\benchmarks\\performance_benchmark.py": 40
+      }
+    },
+    {
+      "file_name": "optimization_runner.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\optimization_runner.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\optimization_runner.py",
+        "D:\\OmniCore\\optimization_runner.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\optimization_runner.py": 55,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\optimization_runner.py": 55,
+        "D:\\OmniCore\\optimization_runner.py": 35
+      }
+    },
+    {
+      "file_name": "types.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\api\\types.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\responses\\types.go",
+        "D:\\OmniCore\\vendors\\ollama\\readline\\types.go",
+        "D:\\OmniCore\\vendors\\ollama\\discover\\types.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\api\\types.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\responses\\types.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\readline\\types.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\discover\\types.go": 35
+      }
+    },
+    {
+      "file_name": "integrated_real_predictions.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAI_Admin_20251120_170809\\consolidated_data\\json_data\\integrated_real_predictions.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\integrated_real_predictions.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAI_Admin_20251120_170809\\consolidated_data\\json_data\\integrated_real_predictions.json": 53,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\integrated_real_predictions.json": 48
+      }
+    },
+    {
+      "file_name": "gateway.py",
+      "master_file": "D:\\OmniCore\\brains\\gateway.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\adapters\\gateway.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\brains\\gateway.py": 30,
+        "D:\\OmniCore\\adapters\\gateway.py": 30
+      }
+    },
+    {
+      "file_name": "CountryRest.java",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\src\\main\\java\\eu\\fayder\\restcountries\\v2\\rest\\CountryRest.java",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\src\\main\\java\\eu\\fayder\\restcountries\\v1\\rest\\CountryRest.java"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\src\\main\\java\\eu\\fayder\\restcountries\\v2\\rest\\CountryRest.java": 50,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\integrations\\restcountries\\src\\main\\java\\eu\\fayder\\restcountries\\v1\\rest\\CountryRest.java": 40
+      }
+    },
+    {
+      "file_name": "tensor.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\fs\\gguf\\tensor.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\convert\\tensor.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\fs\\gguf\\tensor.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\convert\\tensor.go": 35
+      }
+    },
+    {
+      "file_name": "main.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\api\\examples\\multimodal\\main.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\api\\examples\\generate\\main.go",
+        "D:\\OmniCore\\vendors\\ollama\\cmd\\runner\\main.go",
+        "D:\\OmniCore\\vendors\\ollama\\docs\\tools\\extract-examples\\main.go",
+        "D:\\OmniCore\\vendors\\ollama\\api\\examples\\chat\\main.go",
+        "D:\\OmniCore\\vendors\\ollama\\main.go",
+        "D:\\OmniCore\\vendors\\ollama\\api\\examples\\generate-streaming\\main.go",
+        "D:\\OmniCore\\vendors\\ollama\\api\\examples\\pull-progress\\main.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\api\\examples\\multimodal\\main.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\api\\examples\\generate\\main.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\cmd\\runner\\main.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\docs\\tools\\extract-examples\\main.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\api\\examples\\chat\\main.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\main.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\api\\examples\\generate-streaming\\main.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\api\\examples\\pull-progress\\main.go": 35
+      }
+    },
+    {
+      "file_name": "raw.xml",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\raw\\RSS\\2025-10-22\\raw.xml",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\raw\\RSS\\2025-10-21\\raw.xml"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\raw\\RSS\\2025-10-22\\raw.xml": 45,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\data\\raw\\RSS\\2025-10-21\\raw.xml": 45
+      }
+    },
+    {
+      "file_name": "bootstrap.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app\\bootstrap.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\app\\bootstrap.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app\\bootstrap.py": 50,
+        "D:\\OmniCore\\app\\bootstrap.py": 30
+      }
+    },
+    {
+      "file_name": "model_registry.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\models\\model_registry.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\models\\model_registry.json",
+        "D:\\OmniCore\\models\\model_registry.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\models\\model_registry.json": 38,
+        "D:\\OmniCore\\admin_backups\\OmniCore_20251120_152111\\admin_backups\\OmniCore_20251120_152111\\models\\model_registry.json": 38,
+        "D:\\OmniCore\\models\\model_registry.json": 18
+      }
+    },
+    {
+      "file_name": "cogito_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\cogito_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\cogito_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\cogito_test.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\cogito_test.go": 45
+      }
+    },
+    {
+      "file_name": "omnicore_ai_agent.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\omnicore_ai_agent.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\app\\omnicore_ai_agent.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\omnicore_ai_agent.py": 60,
+        "D:\\OmniCore\\app\\omnicore_ai_agent.py": 30
+      }
+    },
+    {
+      "file_name": "name_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\server\\internal\\internal\\names\\name_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\types\\model\\name_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\server\\internal\\internal\\names\\name_test.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\types\\model\\name_test.go": 35
+      }
+    },
+    {
+      "file_name": "images_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\server\\images_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\imageproc\\images_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\server\\images_test.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\imageproc\\images_test.go": 35
+      }
+    },
+    {
+      "file_name": "version.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\version\\version.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\app\\version\\version.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\version\\version.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\app\\version\\version.go": 35
+      }
+    },
+    {
+      "file_name": "olmo3_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\olmo3_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\olmo3_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\olmo3_test.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\olmo3_test.go": 35
+      }
+    },
+    {
+      "file_name": "orchestrator.py",
+      "master_file": "D:\\OmniCore\\pipeline\\orchestrator.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\src\\pipeline\\orchestrator.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\pipeline\\orchestrator.py": 30,
+        "D:\\OmniCore\\src\\pipeline\\orchestrator.py": 25
+      }
+    },
+    {
+      "file_name": "llama.cpp",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\llama\\llama.cpp\\src\\llama.cpp",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\llama\\llama.cpp\\src\\models\\llama.cpp"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\llama\\llama.cpp\\src\\llama.cpp": 42,
+        "D:\\OmniCore\\vendors\\ollama\\llama\\llama.cpp\\src\\models\\llama.cpp": 32
+      }
+    },
+    {
+      "file_name": "ggml_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\fs\\ggml\\ggml_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml_test.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\fs\\ggml\\ggml_test.go": 35
+      }
+    },
+    {
+      "file_name": "imageprocessor.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen3vl\\imageprocessor.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\deepseekocr\\imageprocessor.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\qwen3vl\\imageprocessor.go": 35,
+        "D:\\OmniCore\\vendors\\ollama\\model\\models\\deepseekocr\\imageprocessor.go": 35
+      }
+    },
+    {
+      "file_name": "tsconfig.app.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\tsconfig.app.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\tsconfig.app.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\tsconfig.app.json": 43,
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\tsconfig.app.json": 28
+      }
+    },
+    {
+      "file_name": "qwen3vl_thinking_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\qwen3vl_thinking_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\qwen3vl_thinking_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\model\\parsers\\qwen3vl_thinking_test.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\model\\renderers\\qwen3vl_thinking_test.go": 45
+      }
+    },
+    {
+      "file_name": "omnicore_config.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\configs\\omnicore_config.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\omnicore_config.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\configs\\omnicore_config.json": 43,
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\omnicore_config.json": 43
+      }
+    },
+    {
+      "file_name": "tsconfig.node.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\tsconfig.node.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\tsconfig.node.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\tsconfig.node.json": 43,
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\tsconfig.node.json": 28
+      }
+    },
+    {
+      "file_name": "tools_test.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\tools\\tools_test.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\integration\\tools_test.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\tools\\tools_test.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\integration\\tools_test.go": 35
+      }
+    },
+    {
+      "file_name": "event_bus.py",
+      "master_file": "D:\\omnicore_framework\\event_bus.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\event_bus.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\omnicore_framework\\event_bus.py": 30,
+        "D:\\OmniCore\\event_bus.py": 25
+      }
+    },
+    {
+      "file_name": "omnicore_indexer.py",
+      "master_file": "D:\\OmniCore\\admin_platform\\omnicore_indexer.py",
+      "duplicate_files": [
+        "D:\\omnicore_indexer.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_platform\\omnicore_indexer.py": 50,
+        "D:\\omnicore_indexer.py": 30
+      }
+    },
+    {
+      "file_name": "webview.go",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\app\\cmd\\app\\webview.go",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\app\\webview\\webview.go"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\app\\cmd\\app\\webview.go": 45,
+        "D:\\OmniCore\\vendors\\ollama\\app\\webview\\webview.go": 45
+      }
+    },
+    {
+      "file_name": "common.h",
+      "master_file": "D:\\OmniCore\\vendors\\ollama\\llama\\llama.cpp\\common\\common.h",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\common.h",
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\amx\\common.h"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\vendors\\ollama\\llama\\llama.cpp\\common\\common.h": 30,
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\common.h": 20,
+        "D:\\OmniCore\\vendors\\ollama\\ml\\backend\\ggml\\ggml\\src\\ggml-cpu\\amx\\common.h": 20
+      }
+    },
+    {
+      "file_name": "mypy.ini",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\mypy.ini",
+      "duplicate_files": [
+        "D:\\OmniCore\\mypy.ini"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\mypy.ini": 40,
+        "D:\\OmniCore\\mypy.ini": 15
+      }
+    },
+    {
+      "file_name": "prediction_updater.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\prediction\\prediction_updater.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\footballai\\prediction\\prediction_updater.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\prediction\\prediction_updater.py": 55,
+        "D:\\OmniCore\\footballai\\prediction\\prediction_updater.py": 25
+      }
+    },
+    {
+      "file_name": "ollama_ai.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\ollama_ai.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\app\\ollama_ai.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\ollama_ai.py": 60,
+        "D:\\OmniCore\\app\\ollama_ai.py": 30
+      }
+    },
+    {
+      "file_name": "tsconfig.json",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\tsconfig.json",
+      "duplicate_files": [
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\tsconfig.json"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\dashboard_react\\tsconfig.json": 43,
+        "D:\\OmniCore\\vendors\\ollama\\app\\ui\\app\\tsconfig.json": 28
+      }
+    },
+    {
+      "file_name": "migrate_db.py",
+      "master_file": "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app\\migrate_db.py",
+      "duplicate_files": [
+        "D:\\OmniCore\\app\\migrate_db.py"
+      ],
+      "recommended_action": "keep_master_remove_duplicates",
+      "quality_scores": {
+        "D:\\OmniCore\\admin_backups\\FootballAIPro_v2_20251120_170916\\app\\migrate_db.py": 60,
+        "D:\\OmniCore\\app\\migrate_db.py": 40
+      }
+    }
+  ],
+  "recommendations": [
+    "Consider creating a backup before removing 28 duplicates of '__init__.py'",
+    "Consider creating a backup before removing 8 duplicates of 'CMakeLists.txt'",
+    "Consider creating a backup before removing 95 duplicates of 'meta.yaml'",
+    "Consider creating a backup before removing 19 duplicates of 'README.md'",
+    "Consider creating a backup before removing 8 duplicates of 'requirements.txt'",
+    "Consider creating a backup before removing 7 duplicates of 'model_text.go'",
+    "Consider creating a backup before removing 16 duplicates of 'model.go'",
+    "Consider creating a backup before removing 4 duplicates of 'index.html'",
+    "Consider creating a backup before removing 4 duplicates of 'monitoring_system.py'",
+    "Consider creating a backup before removing 4 duplicates of 'main.py'",
+    "Consider creating a backup before removing 6 duplicates of 'model_vision.go'",
+    "Consider creating a backup before removing 7 duplicates of 'main.go'"
+  ]
+}

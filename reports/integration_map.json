@@ -1,0 +1,33 @@
+{
+  "timestamp": "2025-11-20T22:00:00",
+  "ai_engines": {
+    "Ollama": {
+      "type": "local_llm",
+      "path": "C:\\Users\\aajal\\.ollama",
+      "version": "unknown",
+      "status": "available",
+      "capabilities": ["text_generation", "code_completion", "chat", "embedding"],
+      "models": [],
+      "admin_access": true
+    },
+    "Python_D_MatlaBz_Octave": {
+      "type": "python",
+      "path": "D:\\MatlaBz\\octave_runtime\\Octave-10.3.0\\usr\\bin\\python.exe",
+      "version": "unknown",
+      "status": "available",
+      "capabilities": ["ml_training", "inference", "scripting"],
+      "admin_access": true
+    }
+  },
+  "github_repositories": {},
+  "system_status": {
+    "total_engines": 11,
+    "active_engines": 11,
+    "admin_accessible": 11
+  },
+  "capabilities": {
+    "text_generation": ["Ollama"],
+    "ml_training": ["all_python"],
+    "inference": ["Ollama", "all_python"]
+  }
+}

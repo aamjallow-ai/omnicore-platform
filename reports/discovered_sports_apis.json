@@ -1,0 +1,296 @@
+[
+  {
+    "name": "oritzio/football-database",
+    "description": "Mainly football leagues database of 2024/2025 season in JSON format",
+    "url": "https://github.com/oritzio/football-database",
+    "stars": 25,
+    "language": null,
+    "topics": [
+      "american-football",
+      "champions-league",
+      "english-premier-league",
+      "football",
+      "football-api",
+      "football-data",
+      "football-database",
+      "football-leagues",
+      "footballdata",
+      "mls-teams",
+      "nba-teams",
+      "nfl-teams",
+      "premier-league",
+      "soccer",
+      "soccer-data",
+      "sport",
+      "sports-api"
+    ],
+    "clone_url": "https://github.com/oritzio/football-database.git"
+  },
+  {
+    "name": "n-eq/kooora-unofficial-api",
+    "description": "\u26bd\ufe0f kooora.com unofficial API",
+    "url": "https://github.com/n-eq/kooora-unofficial-api",
+    "stars": 23,
+    "language": "Python",
+    "topics": [
+      "api",
+      "football-api",
+      "kooora",
+      "kooora-api",
+      "league",
+      "sports-api"
+    ],
+    "clone_url": "https://github.com/n-eq/kooora-unofficial-api.git"
+  },
+  {
+    "name": "zporsdata/SportsDataFeedAPI",
+    "description": "XML / JSON Formatlar\u0131nda Spor Veri Hizmetleri (XML / JSON Sports Data Feed API Services) [zporsdata.com]",
+    "url": "https://github.com/zporsdata/SportsDataFeedAPI",
+    "stars": 6,
+    "language": null,
+    "topics": [
+      "bet3000",
+      "betradar",
+      "betting",
+      "betting-backend",
+      "betting-game",
+      "betting-odds",
+      "bwin",
+      "feed",
+      "hititbet",
+      "iddaa",
+      "ios",
+      "php",
+      "python",
+      "realtime",
+      "sports",
+      "sports-api",
+      "sports-betting",
+      "sports-data",
+      "webapp",
+      "websocket"
+    ],
+    "clone_url": "https://github.com/zporsdata/SportsDataFeedAPI.git"
+  },
+  {
+    "name": "radkomih/football_api",
+    "description": "A Ruby interface to the https://www.api-football.com.",
+    "url": "https://github.com/radkomih/football_api",
+    "stars": 5,
+    "language": "Ruby",
+    "topics": [
+      "analytics",
+      "api",
+      "api-client",
+      "api-football",
+      "api-wrapper",
+      "football",
+      "football-data",
+      "rails",
+      "ruby",
+      "sports-api",
+      "sports-data",
+      "sports-stats",
+      "worldcup"
+    ],
+    "clone_url": "https://github.com/radkomih/football_api.git"
+  },
+  {
+    "name": "slashgolf/slashgolf",
+    "description": ":golf: Samples for using the Slash Golf API",
+    "url": "https://github.com/slashgolf/slashgolf",
+    "stars": 5,
+    "language": null,
+    "topics": [
+      "api",
+      "golf",
+      "golf-api",
+      "golfing",
+      "rapidapi",
+      "sports",
+      "sports-analytics",
+      "sports-api"
+    ],
+    "clone_url": "https://github.com/slashgolf/slashgolf.git"
+  },
+  {
+    "name": "ethemdemirkaya/transfermarkt-api-guide",
+    "description": "Unofficial documentation for Transfermarkt's private API endpoints. A community-driven guide for developers.",
+    "url": "https://github.com/ethemdemirkaya/transfermarkt-api-guide",
+    "stars": 2,
+    "language": null,
+    "topics": [
+      "api",
+      "api-documentation",
+      "football-data",
+      "json-api",
+      "reverse-engineering",
+      "soccer-data",
+      "sports-api",
+      "transfermarkt",
+      "unofficial-api"
+    ],
+    "clone_url": "https://github.com/ethemdemirkaya/transfermarkt-api-guide.git"
+  },
+  {
+    "name": "roysti10/sportscaster",
+    "description": "A one stop API solution for your sports data",
+    "url": "https://github.com/roysti10/sportscaster",
+    "stars": 2,
+    "language": "Python",
+    "topics": [
+      "football-api",
+      "nodejs",
+      "scrapy",
+      "scrapyrt",
+      "sports-api"
+    ],
+    "clone_url": "https://github.com/roysti10/sportscaster.git"
+  },
+  {
+    "name": "BurntSushi/nflgame",
+    "description": "An API to retrieve and read NFL Game Center JSON data. It can work with real-time data, which can be used for fantasy football.",
+    "url": "https://github.com/BurntSushi/nflgame",
+    "stars": 1293,
+    "language": "Python",
+    "topics": [],
+    "clone_url": "https://github.com/BurntSushi/nflgame.git"
+  },
+  {
+    "name": "openfootball/football.json",
+    "description": "Free open public domain football data in JSON incl. English Premier League, Bundesliga, Primera Divisi\u00f3n, Serie A and more - No API key required ;-)",
+    "url": "https://github.com/openfootball/football.json",
+    "stars": 865,
+    "language": null,
+    "topics": [
+      "bundesliga",
+      "football",
+      "json",
+      "opendata",
+      "premier-league",
+      "primera-division",
+      "publicdomain",
+      "serie-a"
+    ],
+    "clone_url": "https://github.com/openfootball/football.json.git"
+  },
+  {
+    "name": "cwendt94/espn-api",
+    "description": "ESPN Fantasy API! (Football, Basketball)",
+    "url": "https://github.com/cwendt94/espn-api",
+    "stars": 852,
+    "language": "Python",
+    "topics": [
+      "api",
+      "basketball",
+      "espn",
+      "fantasy",
+      "football"
+    ],
+    "clone_url": "https://github.com/cwendt94/espn-api.git"
+  },
+  {
+    "name": "henriquepgomide/caRtola",
+    "description": "Extra\u00e7\u00e3o de dados da API do CartolaFC, an\u00e1lise explorat\u00f3ria dos dados e modelos preditivos em R e Python - 2014-22. [EN] Data munging, analysis and modeling of CartolaFC - the most popular fantasy football game in Brazil. Data cover years 2014-23.",
+    "url": "https://github.com/henriquepgomide/caRtola",
+    "stars": 469,
+    "language": "HTML",
+    "topics": [
+      "cartola",
+      "dados",
+      "data",
+      "data-science",
+      "jupyter-notebook",
+      "python",
+      "r",
+      "shiny"
+    ],
+    "clone_url": "https://github.com/henriquepgomide/caRtola.git"
+  },
+  {
+    "name": "felipeall/transfermarkt-api",
+    "description": "API service to get data from Transfermarkt",
+    "url": "https://github.com/felipeall/transfermarkt-api",
+    "stars": 354,
+    "language": "Python",
+    "topics": [
+      "fastapi",
+      "football",
+      "players",
+      "scraper",
+      "soccer",
+      "transfermarkt",
+      "webscraping"
+    ],
+    "clone_url": "https://github.com/felipeall/transfermarkt-api.git"
+  },
+  {
+    "name": "mkreiser/ESPN-Fantasy-Football-API",
+    "description": "Connect to ESPN's fantasy football API via this JS API client for web and NodeJS. Available as an npm package.",
+    "url": "https://github.com/mkreiser/ESPN-Fantasy-Football-API",
+    "stars": 341,
+    "language": "JavaScript",
+    "topics": [
+      "api",
+      "api-client",
+      "espn",
+      "fantasy-football",
+      "football",
+      "football-api",
+      "npm-package"
+    ],
+    "clone_url": "https://github.com/mkreiser/ESPN-Fantasy-Football-API.git"
+  },
+  {
+    "name": "amosbastian/fpl",
+    "description": "An asynchronous Python wrapper for the Fantasy Premier League API.",
+    "url": "https://github.com/amosbastian/fpl",
+    "stars": 320,
+    "language": "Python",
+    "topics": [
+      "cli",
+      "fantasy-football",
+      "fantasy-premier-league",
+      "football",
+      "fpl",
+      "hacktoberfest"
+    ],
+    "clone_url": "https://github.com/amosbastian/fpl.git"
+  },
+  {
+    "name": "mhaythornthwaite/Football_Prediction_Project",
+    "description": "This project pulls past game data from api-football, and uses this to predict the outcome of future premier league matches with the use of classical machine learning techniques.",
+    "url": "https://github.com/mhaythornthwaite/Football_Prediction_Project",
+    "stars": 273,
+    "language": "Python",
+    "topics": [
+      "data-science",
+      "data-visualization",
+      "flask",
+      "football",
+      "football-prediction",
+      "machine-learning",
+      "prediction",
+      "premier-league",
+      "python",
+      "scikit-learn"
+    ],
+    "clone_url": "https://github.com/mhaythornthwaite/Football_Prediction_Project.git"
+  },
+  {
+    "name": "rbarton65/espnff",
+    "description": "ESPN Fantasy Football API",
+    "url": "https://github.com/rbarton65/espnff",
+    "stars": 258,
+    "language": "Python",
+    "topics": [
+      "api",
+      "espn",
+      "espn-fantasy-football",
+      "fantasy",
+      "football",
+      "league"
+    ],
+    "clone_url": "https://github.com/rbarton65/espnff.git"
+  }
+]

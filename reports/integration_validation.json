@@ -1,0 +1,45 @@
+{
+  "moonshot": {
+    "success": true,
+    "data": {
+      "count": null,
+      "base": "https://api.moonshot.ai/v1"
+    },
+    "error": null,
+    "status_code": 200,
+    "service": "moonshot",
+    "timestamp": "2025-12-14T04:11:45.251064"
+  },
+  "huggingface": {
+    "success": true,
+    "data": {
+      "version": "1.2.3"
+    },
+    "error": null,
+    "status_code": null,
+    "service": "huggingface",
+    "timestamp": "2025-12-14T04:11:45.251064"
+  },
+  "tensorflow": {
+    "success": true,
+    "data": {
+      "version": "2.20.0",
+      "test_sum": 6
+    },
+    "error": null,
+    "status_code": null,
+    "service": "tensorflow",
+    "timestamp": "2025-12-14T04:11:45.251064"
+  },
+  "ollama": {
+    "success": true,
+    "data": {
+      "status_code": 200,
+      "models_path": "C:\\Users\\aajal\\.ollama\\models"
+    },
+    "error": null,
+    "status_code": 200,
+    "service": "ollama",
+    "timestamp": "2025-12-14T04:11:45.251064"
+  }
+}

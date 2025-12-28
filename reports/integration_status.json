@@ -1,0 +1,142 @@
+﻿{
+    "timestamp":  "2025-12-18T17:07:00",
+    "processes":  [
+                      {
+                          "ProcessName":  "powershell",
+                          "Id":  4188,
+                          "CPU":  46.5625,
+                          "WS":  1810432,
+                          "StartTime":  "\/Date(1766055390055)\/"
+                      },
+                      {
+                          "ProcessName":  "powershell",
+                          "Id":  4492,
+                          "CPU":  2.734375,
+                          "WS":  180224,
+                          "StartTime":  "\/Date(1766067815824)\/"
+                      },
+                      {
+                          "ProcessName":  "powershell",
+                          "Id":  4896,
+                          "CPU":  11.890625,
+                          "WS":  2412544,
+                          "StartTime":  "\/Date(1766055246427)\/"
+                      },
+                      {
+                          "ProcessName":  "powershell",
+                          "Id":  6544,
+                          "CPU":  0.796875,
+                          "WS":  688128,
+                          "StartTime":  "\/Date(1766076567332)\/"
+                      },
+                      {
+                          "ProcessName":  "powershell",
+                          "Id":  6672,
+                          "CPU":  0.734375,
+                          "WS":  2322432,
+                          "StartTime":  "\/Date(1766076567589)\/"
+                      },
+                      {
+                          "ProcessName":  "powershell",
+                          "Id":  7192,
+                          "CPU":  12.71875,
+                          "WS":  2093056,
+                          "StartTime":  "\/Date(1766055267055)\/"
+                      },
+                      {
+                          "ProcessName":  "powershell",
+                          "Id":  8408,
+                          "CPU":  0.640625,
+                          "WS":  2031616,
+                          "StartTime":  "\/Date(1766076567518)\/"
+                      },
+                      {
+                          "ProcessName":  "powershell",
+                          "Id":  8664,
+                          "CPU":  5.546875,
+                          "WS":  32509952,
+                          "StartTime":  "\/Date(1766067815124)\/"
+                      },
+                      {
+                          "ProcessName":  "powershell",
+                          "Id":  8916,
+                          "CPU":  2.34375,
+                          "WS":  2457600,
+                          "StartTime":  "\/Date(1766074790586)\/"
+                      },
+                      {
+                          "ProcessName":  "powershell",
+                          "Id":  14304,
+                          "CPU":  6.125,
+                          "WS":  2326528,
+                          "StartTime":  "\/Date(1766066972802)\/"
+                      },
+                      {
+                          "ProcessName":  "powershell",
+                          "Id":  14324,
+                          "CPU":  2.0625,
+                          "WS":  31748096,
+                          "StartTime":  "\/Date(1766076566247)\/"
+                      },
+                      {
+                          "ProcessName":  "powershell",
+                          "Id":  15116,
+                          "CPU":  0.515625,
+                          "WS":  2277376,
+                          "StartTime":  "\/Date(1766076567427)\/"
+                      },
+                      {
+                          "ProcessName":  "powershell",
+                          "Id":  15336,
+                          "CPU":  589.765625,
+                          "WS":  1259089920,
+                          "StartTime":  "\/Date(1766076566898)\/"
+                      },
+                      {
+                          "ProcessName":  "python",
+                          "Id":  2688,
+                          "CPU":  1.515625,
+                          "WS":  11816960,
+                          "StartTime":  "\/Date(1766076568385)\/"
+                      },
+                      {
+                          "ProcessName":  "python",
+                          "Id":  8548,
+                          "CPU":  33.25,
+                          "WS":  18976768,
+                          "StartTime":  "\/Date(1766076568369)\/"
+                      },
+                      {
+                          "ProcessName":  "python",
+                          "Id":  9804,
+                          "CPU":  701.171875,
+                          "WS":  100651008,
+                          "StartTime":  "\/Date(1766076568432)\/"
+                      },
+                      {
+                          "ProcessName":  "python",
+                          "Id":  10192,
+                          "CPU":  545.546875,
+                          "WS":  4304896,
+                          "StartTime":  "\/Date(1766076568367)\/"
+                      },
+                      {
+                          "ProcessName":  "python",
+                          "Id":  11280,
+                          "CPU":  6.859375,
+                          "WS":  925696,
+                          "StartTime":  "\/Date(1766074767638)\/"
+                      }
+                  ],
+    "files":  {
+                  "integrity_latest":  true,
+                  "omnicore_status":  true,
+                  "deps_map":  true,
+                  "predictions_latest":  true,
+                  "dupes":  true,
+                  "drive_inventory":  true,
+                  "ai_inventory":  true,
+                  "drive_summary":  true
+              },
+    "ok":  true
+}

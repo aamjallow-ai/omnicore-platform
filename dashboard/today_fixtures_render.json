@@ -1,0 +1,256 @@
+{
+  "header": {
+    "generated_at": "2025-12-04T08:02:52.087211Z",
+    "source": "OmniCore Master Directive",
+    "system_status": "OPERATIONAL",
+    "dashboard_review": {
+      "timestamp": "2025-12-04T07:59:38.657958",
+      "directories": {
+        "D:\\AI_Structured_Report": {
+          "files": 0,
+          "size_mb": 0,
+          "types": {}
+        },
+        "D:\\football_analysis_system": {
+          "files": 22,
+          "size_mb": 0.875030517578125,
+          "types": {
+            ".txt": 3,
+            ".json": 9,
+            ".py": 5,
+            ".md": 2,
+            ".bat": 1,
+            ".parquet": 2
+          }
+        },
+        "D:\\FootballAI_Admin": {
+          "files": 558,
+          "size_mb": 1784.975191116333,
+          "types": {
+            ".py": 34,
+            ".json": 467,
+            ".log": 31,
+            ".ps1": 4,
+            "": 4,
+            ".txt": 4,
+            ".get_bytecode(script_path)": 1,
+            ".db": 12,
+            ".csv": 1
+          }
+        },
+        "D:\\FootballAIPro": {
+          "files": 4217,
+          "size_mb": 169.87737560272217,
+          "types": {
+            ".py": 630,
+            ".bat": 10,
+            ".txt": 154,
+            ".md": 60,
+            ".ps1": 32,
+            ".json": 2079,
+            ".zip": 32,
+            "": 38,
+            ".flag": 1,
+            ".asc": 1,
+            ".yml": 5,
+            ".db": 44,
+            ".dataframe": 1,
+            ".in": 1,
+            ".yaml": 19,
+            ".toml": 2,
+            ".csv": 709,
+            ".log": 96,
+            ".txtd": 1,
+            ".html": 67,
+            ".example": 1,
+            ".pdf": 2,
+            ".css": 13,
+            ".js": 68,
+            ".pkl": 30,
+            ".sh": 1,
+            ".conf": 1,
+            ".dockerfile": 2,
+            ".jsonl": 5,
+            ".db-wal": 1,
+            ".db-shm": 1,
+            ".backup_20251030_185642": 1,
+            ".xml": 4,
+            ".parquet": 2,
+            ".backup_20251022_233748": 1,
+            ".backup_20251022_235703": 1,
+            ".joblib": 2,
+            ".bak": 1,
+            ".gz": 1,
+            ".whl": 1,
+            ".exe": 2,
+            ".tag": 2,
+            ".env": 1,
+            ".gif": 2,
+            ".png": 14,
+            ".svg": 59,
+            ".jpg": 1,
+            ".woff2": 2,
+            ".ico": 1,
+            ".sqlite": 2,
+            ".ts": 2,
+            ".tsx": 8
+          }
+        },
+        "D:\\footballaipro.egg-info": {
+          "files": 8,
+          "size_mb": 0.011011123657226562,
+          "types": {
+            ".txt": 6,
+            "": 1,
+            ".json": 1
+          }
+        },
+        "D:\\FootballAIPro_v2": {
+          "files": 3059,
+          "size_mb": 112.37073135375977,
+          "types": {
+            "": 24,
+            ".example": 1,
+            ".py": 384,
+            ".flag": 1,
+            ".csv": 590,
+            ".json": 1845,
+            ".md": 46,
+            ".log": 26,
+            ".ps1": 2,
+            ".bat": 9,
+            ".txt": 42,
+            ".db": 34,
+            ".zip": 4,
+            ".yml": 5,
+            ".bak": 1,
+            ".in": 1,
+            ".dataframe": 1,
+            ".toml": 1,
+            ".txtd": 1,
+            ".asc": 1,
+            ".html": 3,
+            ".yaml": 11,
+            ".tag": 2,
+            ".sqlite": 2,
+            ".sh": 1,
+            ".conf": 1,
+            ".dockerfile": 2,
+            ".js": 1,
+            ".ts": 1,
+            ".svg": 2,
+            ".css": 2,
+            ".tsx": 2,
+            ".jsonl": 2,
+            ".backup_20251030_185642": 1,
+            ".backup_20251022_233748": 1,
+            ".backup_20251022_235703": 1,
+            ".parquet": 1,
+            ".xml": 2,
+            ".whl": 1,
+            ".gz": 1
+          }
+        },
+        "D:\\ml_models": {
+          "files": 5,
+          "size_mb": 5.0895795822143555,
+          "types": {
+            ".db": 1,
+            ".pkl": 3,
+            ".log": 1
+          }
+        },
+        "D:\\UnifiedSystem": {
+          "files": 23,
+          "size_mb": 0.2603311538696289,
+          "types": {
+            ".py": 23
+          }
+        },
+        "D:\\FootballAIPro\\data": {
+          "files": 2289,
+          "size_mb": 94.08660793304443,
+          "types": {
+            ".py": 25,
+            ".db": 14,
+            ".jsonl": 2,
+            ".csv": 578,
+            ".json": 1658,
+            ".db-wal": 1,
+            ".db-shm": 1,
+            "": 1,
+            ".backup_20251030_185642": 1,
+            ".md": 2,
+            ".xml": 2,
+            ".html": 1,
+            ".parquet": 1,
+            ".backup_20251022_233748": 1,
+            ".backup_20251022_235703": 1
+          }
+        },
+        "D:\\OmniCore\\Unified_Football_Databases": {
+          "files": 1,
+          "size_mb": 0.0002002716064453125,
+          "types": {
+            ".json": 1
+          }
+        }
+      },
+      "summary": {
+        "files_scanned": 10182,
+        "errors": 0
+      }
+    }
+  },
+  "integration_map": {
+    "timestamp": "2025-11-20T22:00:00",
+    "ai_engines": {
+      "Ollama": {
+        "type": "local_llm",
+        "path": "C:\\Users\\aajal\\.ollama",
+        "version": "unknown",
+        "status": "available",
+        "capabilities": [
+          "text_generation",
+          "code_completion",
+          "chat",
+          "embedding"
+        ],
+        "models": [],
+        "admin_access": true
+      },
+      "Python_D_MatlaBz_Octave": {
+        "type": "python",
+        "path": "D:\\MatlaBz\\octave_runtime\\Octave-10.3.0\\usr\\bin\\python.exe",
+        "version": "unknown",
+        "status": "available",
+        "capabilities": [
+          "ml_training",
+          "inference",
+          "scripting"
+        ],
+        "admin_access": true
+      }
+    },
+    "github_repositories": {},
+    "system_status": {
+      "total_engines": 11,
+      "active_engines": 11,
+      "admin_accessible": 11
+    },
+    "capabilities": {
+      "text_generation": [
+        "Ollama"
+      ],
+      "ml_training": [
+        "all_python"
+      ],
+      "inference": [
+        "Ollama",
+        "all_python"
+      ]
+    }
+  },
+  "leagues": [],
+  "previous_leagues": []
+}
